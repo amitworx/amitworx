@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Amit Sharma
 
-<!--
-**amitworx/amitworx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer specializing in custom WordPress plugins, React interfaces, Laravel applications, and API integrations.
 
-Here are some ideas to get you started:
+## What I Build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Custom WordPress plugins
+- WooCommerce and membership workflows
+- React dashboards and headless WordPress interfaces
+- Laravel/PHP web applications
+- REST API and third-party integrations
+- SaaS MVPs and developer tools
+
+## Featured Projects
+
+- BuiltByAmit User Role Manager
+- TaskFlowDeck
+- WP REST API Starter Kit
+- Private Legal RAG Core
+
+## Background
+
+Industrial Engineer turned software developer, with a Master of Computer Applications from Manipal University and more than 10 years of freelance experience.
+
+## Links
+
+- Website: https://builtbyamit.com
+- Upwork: https://www.upwork.com/freelancers/amit
+- WordPress.org: https://profiles.wordpress.org/amitworx/
